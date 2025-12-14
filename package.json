@@ -1,0 +1,15 @@
+{
+  "name": "@ayush78588/ayush-kumar-496a48302",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "ayush-kumar-496a48302": "index.js"
+  },
+  "keywords": [],
+  "author": "Ayush Kumar",
+  "license": "ISC",
+  "description": "Ayush Kumar Resume CLI"
+}
